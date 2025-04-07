@@ -1,6 +1,6 @@
 Welcome to the RoboBlocks wiki!
 
-Table of contents
+### Table of contents
 - [API Documentation]()
 - [Architecture]()
 - [Backend Services]()
@@ -8,7 +8,7 @@ Table of contents
 - [Metrics]()
 - [UX Flow]()
 
-What is RoboBlocks?
+### What is RoboBlocks?
 
 Project name: RoboBlocks
 
@@ -18,11 +18,11 @@ Objectives:
 
 Description: 
 
-Main features:
+### Main features:
 - connect to a robot
 - Playground for creating custom code
 
-Technologies:
+### Technologies used:
 - Dart/Flutter
 - FlutterFlow
 - Firestore
