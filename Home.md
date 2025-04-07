@@ -19,7 +19,7 @@ Objectives:
 Description: 
 
 ### Main features:
-- connect to a robot
+- Connect to a robot vis Bluetooth
 - Playground for creating custom code
 
 ### Technologies used:
