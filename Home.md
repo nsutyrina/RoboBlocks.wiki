@@ -1,6 +1,6 @@
 Welcome to the RoboBlocks wiki!
 
-### Table of contents
+## Table of contents
 - [API Documentation]()
 - [Architecture]()
 - [Backend Services]()
@@ -8,21 +8,21 @@ Welcome to the RoboBlocks wiki!
 - [Metrics]()
 - [UX Flow]()
 
-### What is RoboBlocks?
+## What is RoboBlocks?
 
-Project name: RoboBlocks
+**Project name:** RoboBlocks
 
-Goal: Provide a platform for children and teens to learn coding.
+**Goal:** Provide a platform for children and teens to learn coding.
 
-Objectives:
+**Objectives:**
 
-Description: 
+**Description:**
 
-### Main features:
+**Main features:**
 - Connect to a robot vis Bluetooth
 - Playground for creating custom code
 
-### Technologies used:
+**Technologies used:**
 - Dart/Flutter
 - FlutterFlow
 - Firestore
