@@ -1,7 +1,7 @@
 Welcome to the RoboBlocks wiki!
 
 ## Table of contents
-- [API Documentation]()
+- [API Documentation](https://github.com/nsutyrina/RoboBlocks/wiki/API-Documentation)
 - [Architecture]()
 - [Backend Services]()
 - [Database Schema]()
