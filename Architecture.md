@@ -5,21 +5,18 @@ This document provides a comprehensive overview of the architecture of the RoboB
 The frontend of the RoboBlocks app is built using FlutterFlow, a visual development platform that simplifies the creation of UI components and app pages. This architecture is designed for modularity, scalability, and ease of collaboration among the development team.
 
 ### Key Components
-Pages: Pages represent distinct screens or views within the app. Each page is composed of various widgets and layouts that define the user interface and interactivity.
-
-Widgets: FlutterFlow provides a set of core widgets to build the app’s interface. Key widgets include:
-- Button Widget: Used for user interactions such as submitting forms or navigating between pages.
-- TextField Widget: Allows users to input text, such as for login, registration, or data entry forms.
-- ListView Widget: Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
-
-UI Design: The visual design of the app is initially created using Figma, ensuring that the UI aligns with the app's brand and user experience goals. Once the designs are approved, they are implemented in FlutterFlow, where they are connected to the app’s functionality.
+- Pages: Pages represent distinct screens or views within the app. Each page is composed of various widgets and layouts that define the user interface and interactivity.
+- Widgets: FlutterFlow provides a set of core widgets to build the app’s interface. Key widgets include:
+    - Button Widget: Used for user interactions such as submitting forms or navigating between pages.
+    - TextField Widget: Allows users to input text, such as for login, registration, or data entry forms.
+    - ListView Widget: Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
+- UI Design: The visual design of the app is initially created using Figma, ensuring that the UI aligns with the app's brand and user experience goals. Once the designs are approved, they are implemented in FlutterFlow, where they are connected to the app’s functionality.
 
 ### Libraries and Tools
-FlutterFlow: The primary tool for developing the frontend, offering a drag-and-drop interface for building pages and widgets.
-Figma: Used for designing and prototyping the UI before it is implemented in FlutterFlow.
+- FlutterFlow: The primary tool for developing the frontend, offering a drag-and-drop interface for building pages and widgets.
+- Figma: Used for designing and prototyping the UI before it is implemented in FlutterFlow.
 
 ### Interaction with Backend
-
 The frontend communicates with the backend via API calls, sending and receiving data from Firebase services like **Firestore** and **Firebase Authentication**. For example, when a user logs in, the frontend interacts with Firebase Authentication to verify credentials and authenticate the user.
 
 ## Backend Architecture
