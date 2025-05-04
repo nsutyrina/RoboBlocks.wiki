@@ -5,8 +5,8 @@ Detail the structure of the Firestore database used in the app.
 Visual representation of the collections and documents.
 ```
 +-------------------+                     +-------------------+
-|   Collection:     |                     |   Collection:     |
-|      users        |                     |  nps_feedback     |
+|    Collection:    |                     |    Collection:    |
+|       users       |                     |   nps_feedback    |
 +-------------------+                     +-------------------+
 | - email           | <String>            | - feedbackText    | <String>
 | - display_name    | <String>            | - timestamp       | <DateTime>
