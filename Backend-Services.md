@@ -40,16 +40,18 @@ The app also includes custom functions that extend its functionality. These func
 ## Gemini API Integration
 
 **Purpose:**  
-The Gemini API is a key component of the backend services, enabling advanced features such as retrieving user-specific data, processing coding tasks, and interacting with robotics-related functionality.
+The Gemini API is a key component of the backend services, enabling AI-driven features such as retrieving user-specific data, processing coding tasks, and interacting with robotics-related functionality. It powers an AI chatbot integrated into the RoboBlocks app to provide a personalized and interactive learning experience.
 
 **Usage:**  
-- Fetching user-specific data, such as goals and progress, from the server.
-- Allowing the app to communicate with cloud-based services for task execution and data analytics.
+- **Personalized Interactions**: The AI chatbot uses the user's name and age to tailor its tone and responses, making the app more engaging and user-friendly.
+- **Educational Assistance**: The chatbot answers coding-related questions, providing explanations about programming blocks in the app and their functionality.
+- **Task Execution**: The API facilitates communication with cloud-based services for executing tasks and analyzing data.
 
 **Endpoints and Functionality:**  
-The specific endpoints and their usage will depend on the API's functionality. Examples might include:
-- Retrieving user goals.
-- Processing coding tasks submitted from the Blockly interface.
+The Gemini API includes various endpoints that enable the following functionalities:
+- **Retrieve User Goals**: Fetch user-specific goals to align chatbot recommendations with their learning objectives.
+- **Process Coding Tasks**: Handle coding tasks submitted from the Blockly interface, providing feedback or executing actions.
+- **Answer App-Specific Questions**: Provide detailed answers about the app's functionality, including how to use specific Blockly blocks or app features.
 
 ## Bluetooth Integration
 
@@ -62,7 +64,7 @@ The Bluetooth plugin is used to enable communication between the app and physica
 - Receiving telemetry or status updates from the robot.
 
 **Key Features:**  
-- Pairing with multiple devices.
+- Pairing with the robot.
 - Real-time communication for coding and testing robot functionality.
 
 The following custom actions have been created in FlutterFlow to interact with the robot through Bluetooth. These actions enable seamless communication and control of robot functionalities via Bluetooth and other mechanisms integrated into the app:
