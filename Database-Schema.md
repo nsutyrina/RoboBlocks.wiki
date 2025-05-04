@@ -71,7 +71,7 @@ Details of the fields within each document, including data types and any relatio
 #### nps_feedback
 - **feedbackText (String):** The text of the feedback provided by the user.  
 - **timestamp (DateTime):** The timestamp when the feedback was submitted.  
-- **score (String):** The NPS score given by the user, typically represented as a string (e.g., "10").  
+- **score (String):** The NPS score given by the user, typically represented as a string (e.g., "5").  
 
 ## JSON Schema
 This section displays the JSON schema of the documents within the Firestore following the 305Soft standard JSON schema format.
@@ -152,7 +152,7 @@ This section displays the JSON schema of the documents within the Firestore foll
       "format": "date-time"
     },
     "score": {
-      "description": "The NPS score provided by the user (typically a string representation of a number, e.g., '10')",
+      "description": "The NPS score provided by the user (typically a string representation of a number, e.g., '5')",
       "type": "string"
     }
   },
