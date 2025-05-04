@@ -1,17 +1,80 @@
 ## Purpose
-Detail the configuration and usage of various services integrated into the app.
+This document details the configuration and usage of various backend services integrated into the RoboBlocks app. These services include Authentication, Database Security, Metrics/Analytics, and integrations with third-party plugins such as Gemini API, Bluetooth, and Blockly.
 
 ## Authentication
-Configuration and usage of Authentication, including the authentication method(s) used (e.g. email/password, Google, Facebook, etc) any custom rules or integrations
 
-## Cloud Functions
-Overview of Cloud Functions used, their triggers, code, code documentation, and deployment
+**Purpose:** Configures and manages the authentication system for the app, including the methods used for user authentication and any custom rules or integrations.
+
+**Authentication Usage:**  
+Authentication is used to verify user credentials during the login process and facilitate user account creation.
+
+**Authentication Methods:**  
+- **Email/Password:** RoboBlocks uses email/password-based authentication for user account creation and sign-in. This method allows users to register, log in, and manage their accounts securely.
+- **Google Account:** Users can sign in or sign up using their Google accounts, making the process faster and more convenient. This method leverages Firebase Authentication's Google provider for secure login.
+
+**Custom Authentication Rules:**  
+There are no custom authentication rules specified beyond the standard Firebase Authentication methods.
+
+## Gemini API Integration
+
+**Purpose:**  
+The Gemini API is a key component of the backend services, enabling advanced features such as retrieving user-specific data, processing coding tasks, and interacting with robotics-related functionality.
+
+**Usage:**  
+- Fetching user-specific data, such as goals and progress, from the server.
+- Allowing the app to communicate with cloud-based services for task execution and data analytics.
+
+**Endpoints and Functionality:**  
+The specific endpoints and their usage will depend on the API's functionality. Examples might include:
+- Retrieving user goals.
+- Processing coding tasks submitted from the Blockly interface.
+
+## Bluetooth Integration
+
+**Purpose:**  
+The Bluetooth plugin is used to enable communication between the app and physical robots. This allows users to deploy their code and control robot actions.
+
+**Usage:**  
+- Establishing a Bluetooth connection with supported devices.
+- Sending commands to execute robotic movements or actions.
+- Receiving telemetry or status updates from the robot.
+
+**Key Features:**  
+- Pairing with multiple devices.
+- Real-time communication for coding and testing robot functionality.
+
+## Blockly Plugin Integration
+
+**Purpose:**  
+The Blockly plugin powers the visual programming interface within the RoboBlocks app. It enables users to create code by dragging and dropping blocks, which is then executed on their connected robots.
+
+**Usage:**  
+- Providing a user-friendly interface for programming without requiring knowledge of syntax.
+- Translating block-based code into executable JavaScript or Python.
+- Integrating with the Gemini API and Bluetooth plugin to execute code on robots.
 
 ## Database Security
-Describe database security rules and how/where they are set.
+
+**How/Where it is Set:**  
+The database security rules are configured within FlutterFlow and Firebase. These rules ensure that only authorized users can access or modify specific data.
+
+**Rules:**  
+- **Write/Read Access:** Users can only read or write data that belongs to them (e.g., their goals, feedback, and settings).  
+- **Create/Delete Access:** Restricted to authenticated users with proper permissions.
 
 ## Metrics/Analytics
-Describe how all metrics are collected referring to specific services on the backend (e.g. Firebase Analytics).
 
-## Remote Configuration. 
-If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
+The following metrics are tracked to measure user engagement, satisfaction, and the app's overall success:
+
+1. **Registration Rate:** Collected via Google Analytics to track the percentage of users who successfully complete registration.  
+2. **Net Promoter Score (NPS):** In-app survey responses are collected as custom events in Google Analytics to measure user satisfaction and likelihood to recommend the app.  
+3. **Daily Active Users (DAU):** Measured using Firebase Analytics to track the number of unique users interacting with the app daily.  
+4. **Click Through Rate (CTR):** Custom events are set up to measure the rate of clicks through the Golden Path (e.g., goal-setting pages).  
+5. **Goal Completion Rate:** Tracked as a custom event in Firebase Analytics to measure the percentage of users who successfully complete their goals.  
+6. **Time from Last Login:** Measured using Firebase Analytics to track user login frequency.
+
+## Remote Configuration
+
+No remote configuration is currently used in RoboBlocks.
+
+This document provides an overview of the backend services and integrations that support the RoboBlocks app, ensuring a seamless experience for users while maintaining a secure and functional system.
