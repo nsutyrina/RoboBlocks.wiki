@@ -3,7 +3,7 @@ Detail the structure of the Firestore database used in the app.
 
 ## Database Diagram
 Visual representation of the collections and documents.
-
+```
 +-------------------+                     +-------------------+
 |   Collection:     |                     |   Collection:     |
 |      users        |                     |  nps_feedback     |
@@ -18,7 +18,7 @@ Visual representation of the collections and documents.
 | - LastLogin       | <DateTime>
 | - loginStreak     | <Integer>
 +-------------------+                     +-------------------+
-
+```
 ## Collections and Documents
 Description of each collection and the structure of its documents.
 
@@ -44,7 +44,7 @@ Description of each collection and the structure of its documents.
 ### nps_feedback
 - Purpose: This collection is used to store feedback provided by users regarding their experience with the RoboBlocks app.
 - Document ID: This is the uid generated automatically to represent this document.
-- Document structure: Each document in the nps_feedback collection represents a response users provide and contains fields as follows:
+- Document structure: Each document in the nps_feedback collection represents a user response and includes the following fields:
 
 ```
 {
