@@ -4,6 +4,21 @@ Detail the structure of the Firestore database used in the app.
 ## Database Diagram
 Visual representation of the collections and documents.
 
++-------------------+                     +-------------------+
+|   Collection:     |                     |   Collection:     |
+|      users        |                     |  nps_feedback     |
++-------------------+                     +-------------------+
+| - email           | <String>           | - feedbackText    | <String>
+| - display_name    | <String>           | - timestamp       | <DateTime>
+| - photo_url       | <Image Path>       | - score           | <String>
+| - uid             | <String>           | 
+| - created_time    | <DateTime>         
+| - phone_number    | <String>           
+| - age             | <Integer>
+| - LastLogin       | <DateTime>
+| - loginStreak     | <Integer>
++-------------------+                     +-------------------+
+
 ## Collections and Documents
 Description of each collection and the structure of its documents.
 
