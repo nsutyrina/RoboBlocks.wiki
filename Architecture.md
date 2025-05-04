@@ -10,7 +10,10 @@ The frontend of the RoboBlocks app is built using FlutterFlow, a visual developm
   - **Button Widget:** Used for user interactions such as submitting forms or navigating between pages.
   - **TextField Widget:** Allows users to input text, such as for login, registration, or data entry forms.
   - **ListView Widget:** Displays a scrollable list of items, ideal for presenting data like user-generated content or app resources.
-  - **BlocklyWebView Custom Widget:** This widget uses a WebView to load a webpage that hosts the Google Blockly editor. This allows users to interact with Blockly directly within RoboBlocks app without leaving the application.
+  - **BlocklyWebView Custom Widget**: 
+        - **Purpose**: The BlocklyWebView Custom Widget embeds a WebView to load a webpage hosting the Google Blockly editor. This allows users to interact with Blockly directly within the RoboBlocks app without needing to leave the application. 
+        - **Functionality**: Users can create and manipulate visual programming blocks (e.g., for controlling a robot or learning programming concepts). This widget is entirely front-end and does not rely on backend interactions unless explicitly configured for data export or processing.
+        - **Use Case**: Ideal for educational or interactive activities where users visually program tasks or logic for the robot.
 
 - **UI Design:** The visual design of the app is initially created using Figma, ensuring that the UI aligns with the app's brand and user experience goals. Once the designs are approved, they are implemented in FlutterFlow, where they are connected to the app’s functionality.
 
