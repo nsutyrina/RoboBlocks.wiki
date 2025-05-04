@@ -32,4 +32,4 @@ Welcome to the RoboBlocks wiki!
 - Flutterflow (Frontend)
 - Firebase (Backend user authentication and app analytics)
 - Firestore (Backend storage of user credential and relevant information)
-- Figma (Fronend design)
+- Figma (Frontend design)
