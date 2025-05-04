@@ -27,7 +27,8 @@ Description of each collection and the structure of its documents.
 - Document ID: This is the uid generated automatically to represent this document.
 - Document structure: Each document in the Users collection represents an individual user and contains fields that describe their profile and interactions in the app. A user document is structured as follows:
 
-`{
+```json
+{
 "created_time": "May 3, 2025 at 8:39:43 PM UTC-4",
 "display_name": "User Name", 
 "email": "user@example.com",  
@@ -37,18 +38,21 @@ Description of each collection and the structure of its documents.
 "age": 15,  
 "LastLogin": "May 3, 2025 at 8:30:00 PM UTC-4",
 "loginStreak": 7
-}`
+}
+```
 
 ### nps_feedback
 - Purpose: This collection is used to store feedback provided by users regarding their experience with the RoboBlocks app.
 - Document ID: This is the uid generated automatically to represent this document.
 - Document structure: Each document in the nps_feedback collection represents a response users provide and contains fields as follows:
 
-`{
+```json
+{
 "feedbackText": "I would recommend this app",
 "timestamp": "May 3, 2025 at 8:39:43 PM UTC-4", 
 "score": "5",
-}`
+}
+```
 
 ## Fields and Data Types
 Details of the fields within each document, including data types and any relationships between collections.
@@ -74,7 +78,8 @@ This section displays the JSON schema of the documents within the Firestore foll
 
 ### users
 
-`{
+```json
+{
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "User",
   "description": "Schema for user documents in Firestore",
@@ -125,11 +130,13 @@ This section displays the JSON schema of the documents within the Firestore foll
     }
   },
   "required": ["email", "display_name", "uid", "created_time"]
-}`
+}
+```
 
 ### nps_feedback
 
-`{
+```json
+{
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "NPS Feedback",
   "description": "Schema for NPS feedback documents in Firestore",
@@ -150,4 +157,5 @@ This section displays the JSON schema of the documents within the Firestore foll
     }
   },
   "required": ["feedbackText", "timestamp", "score"]
-}`
+}
+```
