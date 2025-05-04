@@ -40,13 +40,16 @@ Firebase Authentication:
 - Methods supported: Email and Password authentication, Google Sign In
 
 Firestore stores key user information, such as:
-- Email
-- Name
-- Age
-- UID (User ID)
-- Account creation timestamp
-- User Satisfaction Rating
-- User Recommendation Rating
+- Email (Users collection)
+- Name (Users collection)
+- Age (Users collection)
+- UID (User ID) (Users collection)
+- Account creation timestamp (Users collection)
+- Last login timestamp (Users collection)
+- Login streak (Users collection)
+- User Satisfaction Rating (NPS Feedback collection, as part of feedback surveys)
+- User Recommendation Rating (NPS Score) (NPS Feedback collection, as part of feedback surveys)
+- Feedback text (NPS Feedback collection)
 
 ### Firebase Analytics
 Other relevant information stored in Firestore includes Firebase Analytics that collects data on app usage, user interactions, and performance, including:
