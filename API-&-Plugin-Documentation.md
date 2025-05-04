@@ -22,9 +22,6 @@ This plugin is responsible for:
 Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
 
 ## Authentication
-- Gemini
-No authentication mechanism is required.
-- Blockly
-No authentication mechanism is required.
-- Bluetooth
-No authentication mechanism is required.
+- Gemini: no authentication mechanism is required.
+- Blockly: no authentication mechanism is required.
+- Bluetooth: no authentication mechanism is required.
