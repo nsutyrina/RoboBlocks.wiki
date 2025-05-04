@@ -24,7 +24,9 @@ Details of the expected request and response formats, including headers, paramet
 ## Authentication
 - Gemini
 No authentication mechanism is required.
+
 - Blockly
+
 No authentication mechanism is required.
 - Bluetooth
 No authentication mechanism is required.
