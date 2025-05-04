@@ -27,7 +27,7 @@ Description of each collection and the structure of its documents.
 - Document ID: This is the uid generated automatically to represent this document.
 - Document structure: Each document in the Users collection represents an individual user and contains fields that describe their profile and interactions in the app. A user document is structured as follows:
 
-```json
+```
 {
 "created_time": "May 3, 2025 at 8:39:43 PM UTC-4",
 "display_name": "User Name", 
@@ -46,7 +46,7 @@ Description of each collection and the structure of its documents.
 - Document ID: This is the uid generated automatically to represent this document.
 - Document structure: Each document in the nps_feedback collection represents a response users provide and contains fields as follows:
 
-```json
+```
 {
 "feedbackText": "I would recommend this app",
 "timestamp": "May 3, 2025 at 8:39:43 PM UTC-4", 
