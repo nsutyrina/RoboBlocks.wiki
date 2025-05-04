@@ -14,9 +14,8 @@ Blockly is a visual programming editor by Google that uses drag-and-drop blocks.
 
 #### Custom Blocks
 
-- **Purpose**: The custom blocks are designed to teach specific programming concepts and interact with the robot directly. Each block represents a specific command or logic that the user can drag and drop to create programs for the robot.
+**Purpose**: The custom blocks are designed to teach specific programming concepts and interact with the robot directly. Each block represents a specific command or logic that the user can drag and drop to create programs for the robot.
 
-#### Examples of Custom Blocks
 ##### **Go Forwards Block: Instructs the robot to move forward.**
 ![Go Forwards Block](https://github.com/user-attachments/assets/b01d724d-3e91-4cc1-b99d-352d661b9993)
 
