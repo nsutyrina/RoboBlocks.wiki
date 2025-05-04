@@ -25,13 +25,10 @@ The frontend communicates with the backend via API calls, sending and receiving 
 ## Backend Architecture
 The backend of the RoboBlocks app leverages Firebase for key functionalities such as user authentication, data storage, and app analytics. Firebase tools used in the backend include Firestore (NoSQL database), Firebase Authentication, and Firebase Analytics.
 ### Key Components
-Firebase: The core platform for backend services, providing tools to manage user authentication, data storage, and analytics.
-
-Firestore: A NoSQL database that stores user data, app-related information, and various other content related to the app.
-
-Firebase Authentication: Handles user sign-ins, account creation, and identity verification.
-
-Firebase Analytics: Provides insights into app usage and user behavior, helping to track key metrics and improve user experience.
+- Firebase: The core platform for backend services, providing tools to manage user authentication, data storage, and analytics.
+- Firestore: A NoSQL database that stores user data, app-related information, and various other content related to the app.
+- Firebase Authentication: Handles user sign-ins, account creation, and identity verification.
+- Firebase Analytics: Provides insights into app usage and user behavior, helping to track key metrics and improve user experience.
 
 ### User Authentication and Account Creation
 Purpose: To enable user sign-in and account creation.
