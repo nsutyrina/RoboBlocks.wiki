@@ -15,6 +15,46 @@ Authentication is used to verify user credentials during the login process and f
 **Custom Authentication Rules:**  
 There are no custom authentication rules specified beyond the standard Firebase Authentication methods.
 
+## Custom Actions
+The following custom actions have been created in FlutterFlow to interact with the robot. These actions enable seamless communication and control of robot functionalities via Bluetooth and other mechanisms integrated into the app:
+- **connectDevice (bool)**: Establishes a connection with the robot using Bluetooth.
+- **findDevices (BTDevicesStruct)**: Scans and identifies available Bluetooth devices for connection.
+- **isBluetoothEnabled (bool)**: Checks whether Bluetooth is enabled on the user's device.
+- **logCustomAnalyticsEvent (No Output)**: Logs custom analytics events for tracking user interactions or robot activities.
+- **sendBackward (String)**: Sends a command to move the robot backward.
+- **sendDance (String)**: Sends a command to make the robot perform a dance routine.
+- **sendFollowObj (String)**: Sends a command to enable the robot to follow an object.
+- **sendForward (String)**: Sends a command to move the robot forward.
+- **sendIdle (String)**: Sends a command to set the robot to an idle state.
+- **sendLeft (String)**: Sends a command to turn the robot left.
+- **sendMusic (String)**: Sends a command to play music through the robot.
+- **sendObstacleAvoid (String)**: Sends a command to enable the robot's obstacle avoidance mode.
+- **sendRight (String)**: Sends a command to turn the robot right.
+- **sendVolDown (String)**: Sends a command to decrease the robot's volume.
+- **sendVolUp (String)**: Sends a command to increase the robot's volume.
+
+## Custom Functions
+The app also includes custom functions that extend its functionality. These functions are implemented in Dart and are used to handle specific tasks or calculations.
+
+### daysSinceLastLogin
+- **Purpose**: Calculates the number of days between two dates, ignoring the time component, to determine how many days have passed since the last login.
+- **Parameters**:
+  - `from (DateTime)`: The earlier date, representing the last login date.
+  - `to (DateTime)`: The later date, representing the current date.
+- **Returns**: `int` - The number of days between the two dates.
+- **Code**:
+  ```dart
+  int daysSinceLastLogin(
+    DateTime from,
+    DateTime to,
+  ) {
+    from = DateTime(from.year, from.month, from.day);
+    to = DateTime(to.year, to.month, to.day);
+    return (to.difference(from).inHours / 24).round();
+  }
+  ```
+- **Use Case**: This function is used to track user login activity and can be integrated into analytics or user behavior tracking systems.
+
 ## Gemini API Integration
 
 **Purpose:**  
