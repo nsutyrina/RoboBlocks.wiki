@@ -7,7 +7,26 @@ The Gemini AI API is an interface that enables developers to integrate advanced 
 
 ## Plugin Endpoints
 ### Blockly
-Blockly is a visual programming editor by Google that uses drag-and-drop blocks. It’s the engine that powers the most popular coding education programs world wide. We used to create custom blocks for our lessons.
+
+Blockly is a visual programming editor by Google that uses drag-and-drop blocks. It powers the most popular coding education programs worldwide. In the RoboBlocks app, we have created **custom blocks** for our lessons to enhance the learning experience and provide tailored functionality.
+
+#### Custom Blocks
+
+- **Purpose**: The custom blocks are designed to teach specific programming concepts and interact with the robot directly. Each block represents a specific command or logic that the user can drag and drop to create programs for the robot.
+
+- **Examples of Custom Blocks**:
+  - **Move Forward Block**: Instructs the robot to move forward by a specified distance.
+  - **Turn Left/Right Block**: Commands the robot to turn by a given angle.
+  - **Play Music Block**: Plays a pre-defined tune on the robot.
+  - **Obstacle Avoidance Block**: Enables the robot to avoid obstacles in its path.
+
+- **Block Implementation**:
+  - Each custom block is defined using Blockly’s block definition language.
+  - The blocks are preloaded into the Blockly editor when it is launched in the app.
+
+- **Integration**:
+  - The BlocklyWebView Custom Widget is used to display the Blockly editor, including these custom blocks, in the app.
+  - Programs created using the custom blocks can be exported or executed to interact with the robot.
 
 ### Bluetooth
 The Bluetooth plugin is a core module that enables seamless wireless communication between the mobile application and the robot. It provides the essential interface for discovering, connecting to, and exchanging data with Bluetooth-enabled robotic devices.
