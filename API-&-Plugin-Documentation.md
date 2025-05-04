@@ -18,21 +18,17 @@ Blockly is a visual programming editor by Google that uses drag-and-drop blocks.
 
 #### Examples of Custom Blocks
 
-##### **Go Forwards Block**
-![Go Forwards Block](https://github.com/user-attachments/assets/b01d724d-3e91-4cc1-b99d-352d661b9993)
-- **Description**: Instructs the robot to move forward.
+- **Go Forwards Block**
+![Go Forwards Block: Instructs the robot to move forward.](https://github.com/user-attachments/assets/b01d724d-3e91-4cc1-b99d-352d661b9993)
 
-##### **Go Backwards Block**
-![Go Backwards Block](https://github.com/user-attachments/assets/6e4f244a-13c6-4c90-915c-3ad9a8f55074)
-- **Description**: Instructs the robot to move backward.
+- **Go Backwards Block**
+![Go Backwards Block: Instructs the robot to move backward.](https://github.com/user-attachments/assets/6e4f244a-13c6-4c90-915c-3ad9a8f55074)
 
-##### **Moving Left Block**
-![Moving Left Block](https://github.com/user-attachments/assets/b85d72ff-b1f7-47f1-837f-46024f9eb40b)
-- **Description**: Instructs the robot to turn and move left.
+- **Moving Left Block**
+![Moving Left Block: Instructs the robot to turn and move left.](https://github.com/user-attachments/assets/b85d72ff-b1f7-47f1-837f-46024f9eb40b)
 
-##### **Moving Right Block**
-![Moving Right Block](https://github.com/user-attachments/assets/3c50cad9-62f9-4033-936f-f0307668e620)
-- **Description**: Instructs the robot to turn and move right.
+- **Moving Right Block**
+![Moving Right Block: Instructs the robot to turn and move right.](https://github.com/user-attachments/assets/3c50cad9-62f9-4033-936f-f0307668e620)
 
 #### Block Implementation
 - Each custom block is defined using Blockly’s block definition language.
