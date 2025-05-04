@@ -2,8 +2,8 @@
 This page provides detailed information about the Web APIs and cloud functions used by the app. It includes descriptions of the API endpoints, request methods, request and response formats, and authentication mechanisms.
 
 ## API Endpoints
-###Gemini
-The Gemini AI API is a powerful interface that enables developers to integrate advanced AI capabilities into their applications. The RoboBlocks app integrates the Gemini AI API to power its chatbot feature. This AI chatbot is pre-configured with user-specific information and knowledge of how the RoboBlocks app functions. It provides personalized guidance, answers coding-related questions, and offers helpful tips tailored to the user's learning journey.
+### Gemini
+The Gemini AI API is an interface that enables developers to integrate advanced AI capabilities into their applications. The RoboBlocks app integrates the Gemini AI API to power its chatbot feature. This AI chatbot is pre-configured with user-specific information and knowledge of how the RoboBlocks app functions. It provides personalized guidance, answers coding-related questions, and offers helpful tips tailored to the user's learning journey.
 
 ## Plugin Endpoints
 ### Blockly
