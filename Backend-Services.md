@@ -1,5 +1,5 @@
 ## Purpose
-This document details the configuration and usage of various backend services integrated into the RoboBlocks app. These services include Authentication, Database Security, Metrics/Analytics, and integrations with third-party plugins such as Gemini API, Bluetooth, and Blockly.
+This document details the configuration and usage of various backend services integrated into the RoboBlocks app. These services include Authentication, Custom Functions, Database Security, Metrics/Analytics, and integrations with third-party plugins such as Gemini API, and Bluetooth.
 
 ## Authentication
 
