@@ -35,7 +35,7 @@ The app also includes custom functions that extend its functionality. These func
     return (to.difference(from).inHours / 24).round();
   }
   ```
-- **Use Case**: This function is used to track user login activity and can be integrated into analytics or user behavior tracking systems.
+- **Use Case**: This function is used to track user login activity and can be integrated into analytics and track user streaks.
 
 ## Gemini API Integration
 
