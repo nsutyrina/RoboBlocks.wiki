@@ -1,13 +1,14 @@
 ## Purpose
-Document the Web APIs and your own cloud functions used by the app, including endpoints, request methods, and data formats.
+This page provides detailed information about the Web APIs and cloud functions used by the app. It includes descriptions of the API endpoints, request methods, request and response formats, and authentication mechanisms.
 
 ## API Endpoints
-List of API endpoints with descriptions of their purpose.
+###Gemini
+The Gemini AI API is a powerful interface that enables developers to integrate advanced AI capabilities into their applications. The RoboBlocks app integrates the Gemini AI API to power its chatbot feature. This AI chatbot is pre-configured with user-specific information and knowledge of how the RoboBlocks app functions. It provides personalized guidance, answers coding-related questions, and offers helpful tips tailored to the user's learning journey.
 
 ## Plugin Endpoints
-List of plugins with descriptions of their purpose.
 ### Blockly
 Blockly is a visual programming editor by Google that uses drag-and-drop blocks. It’s the engine that powers the most popular coding education programs world wide. We used to create custom blocks for our lessons.
+
 ### Bluetooth
 The Bluetooth plugin is a core module that enables seamless wireless communication between the mobile application and the robot. It provides the essential interface for discovering, connecting to, and exchanging data with Bluetooth-enabled robotic devices.
 
@@ -21,8 +22,9 @@ This plugin is responsible for:
 Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
 
 ## Authentication
-Supported Authentication Methods
-- Email & Password: Users can sign up and log in using their email address and a secure password.
-- Google Sign-In: Users can authenticate quickly using their Google account via Firebase’s integrated OAuth support.
-
-Firebase handles all authentication logic, including account creation, session management, and credential storage. Tokens are securely managed by Firebase, and user sessions are automatically refreshed to ensure seamless access.
+- Gemini
+No authentication mechanism is required.
+- Blockly
+No authentication mechanism is required.
+- Bluetooth
+No authentication mechanism is required.
