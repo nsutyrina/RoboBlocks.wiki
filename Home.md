@@ -2,11 +2,11 @@ Welcome to the RoboBlocks wiki!
 
 ## Table of contents
 - [API Documentation](https://github.com/nsutyrina/RoboBlocks/wiki/API-Documentation)
-- [Architecture]()
-- [Backend Services]()
-- [Database Schema]()
-- [Metrics]()
-- [UX Flow]()
+- [Architecture](https://github.com/nsutyrina/RoboBlocks/wiki/Architecture)
+- [Backend Services](https://github.com/nsutyrina/RoboBlocks/wiki/Backend-Services)
+- [Database Schema](https://github.com/nsutyrina/RoboBlocks/wiki/Database-Schema)
+- [Metrics](https://github.com/nsutyrina/RoboBlocks/wiki/Metrics)
+- [UX Flow](https://github.com/nsutyrina/RoboBlocks/wiki/UX-Flow)
 
 ## What is RoboBlocks?
 
