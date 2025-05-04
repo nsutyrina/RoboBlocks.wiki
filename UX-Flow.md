@@ -3,9 +3,18 @@ The purpose of the UX Flow section in developer documentation is to provide a cl
 
 ## Wireframes
 Visual sketches of each app screen.
-![image](https://github.com/user-attachments/assets/fabdf0ab-3497-46a3-8d39-e5b108b333db)
 
 ## App Screens
+### Login Page
+### Sign Up Page
+### Onboarding
+### Home Page
+### Connect with Bluetooth
+### Lesson 1
+### Lesson 2
+### Lesson 3
+### Controller
+### Blockly Playground 
 
 ## App Screen Flow
 Flowchart showing the sequence of user interactions and transitions between screens.
