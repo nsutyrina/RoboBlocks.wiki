@@ -55,4 +55,8 @@ Details of the fields within each document, including data types and any relatio
 - scor              String
 
 ## JSON Schema
-305Soft standard JSON schema
+This section displays the JSON schema of the documents within the Firestore following the 305Soft standard JSON schema format.
+
+### users
+
+### nps_feedback
