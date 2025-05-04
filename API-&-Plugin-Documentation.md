@@ -18,7 +18,7 @@ Blockly is a visual programming editor by Google that uses drag-and-drop blocks.
 
 #### Examples of Custom Blocks
 
-- **Go Forwards Block**
+##### **Go Forwards Block**
 ![Go Forwards Block: Instructs the robot to move forward.](https://github.com/user-attachments/assets/b01d724d-3e91-4cc1-b99d-352d661b9993)
 
 - **Go Backwards Block**
