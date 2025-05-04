@@ -15,9 +15,9 @@ Welcome to the RoboBlocks wiki!
 **Goal:** Empower the next generation of innovators by providing an interactive and engaging platform for learning coding and robotics.
 
 **Objectives:**
-    - Foster creativity and problem-solving skills through hands-on coding experiences.
-    - Enable users to code, create, and control real robots with ease.
-    - Provide a fun and gamified learning environment through guided lessons and challenges.
+- Foster creativity and problem-solving skills through hands-on coding experiences.
+- Enable users to code, create, and control real robots with ease.
+- Provide a fun and gamified learning environment through guided lessons and challenges.
 
 **Description:** RoboBlocks is an educational platform designed for children and teens to explore the world of coding and robotics. The app combines the power of Flutter with interactive lessons, an intuitive playground for creating code, and an AI chatbot to assist learners. Users can connect to real robots via Bluetooth and experience a seamless blend of learning and play. With engaging challenges and a focus on creativity, RoboBlocks inspires future engineers, programmers, and innovators in an accessible and exciting way.
 
