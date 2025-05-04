@@ -12,8 +12,11 @@ Description of each collection and the structure of its documents.
 - Document ID: This is the uid generated automatically to represent this document.
 - Document structure: Each document in the Users collection represents an individual user and contains fields that describe their profile and interactions in the app. A user document is structured as follows:
 `{
+
   "created_time": "May 3, 2025 at 8:39:43 PM UTC-4",  
+
   "display_name": "User Name", 
+
   "email": "user@example.com",  
   "photo_url": "path/to/image.jpg", 
   "uid": "unique-user-id", 
