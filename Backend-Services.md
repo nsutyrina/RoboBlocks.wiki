@@ -82,16 +82,6 @@ The following custom actions have been created in FlutterFlow to interact with t
 - **sendVolDown (String)**: Sends a command to decrease the robot's volume.
 - **sendVolUp (String)**: Sends a command to increase the robot's volume.
 
-## Blockly Plugin Integration
-
-**Purpose:**  
-The Blockly plugin powers the visual programming interface within the RoboBlocks app. It enables users to create code by dragging and dropping blocks, which is then executed on their connected robots.
-
-**Usage:**  
-- Providing a user-friendly interface for programming without requiring knowledge of syntax.
-- Translating block-based code into executable JavaScript or Python.
-- Integrating with the Gemini API and Bluetooth plugin to execute code on robots.
-
 ## Database Security
 
 **How/Where it is Set:**  
