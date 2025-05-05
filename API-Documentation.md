@@ -51,7 +51,7 @@ await handleBlocklyCommand(char, deviceId);
 
 ---
 
-## 🔌 Bluetooth Custom Actions
+## Bluetooth Custom Actions
 
 Bluetooth communication is handled using the [`flutter_blue_plus`](https://pub.dev/packages/flutter_blue_plus) package. Each action writes a command byte to characteristic UUID `FFE2` under service UUID `FFE0`.
 
@@ -87,14 +87,14 @@ Future<String> sendForward(BTDevicesStruct deviceInfo) async {
 
 ---
 
-## 🔐 Authentication
+## Authentication
 
 There is no external API authentication.  
 All communication is internal between the WebView and the connected Flutter app, using the local `deviceId` passed from Flutter to JavaScript.
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 | Package                | Purpose                                      |
 |------------------------|----------------------------------------------|
