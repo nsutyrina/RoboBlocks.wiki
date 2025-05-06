@@ -34,9 +34,9 @@ The frontend of the RoboBlocks app is built using FlutterFlow, a visual developm
 |  +--------------------+   +------------------+ |
 |                                                |
 |  +--------------------+   +------------------+ |
-|  | Firebase Analytics |   | Other APIs       | |
+|  | Firebase Analytics |   | APIs             | |
 |  | - Usage Insights   |   | - Gemini AI      | |
-|  | - User Behavior    |   | - Chatbot        | |
+|  | - User Behavior    |   |                  | |
 |  +--------------------+   +------------------+ |
 +------------------------------------------------+
 ```
