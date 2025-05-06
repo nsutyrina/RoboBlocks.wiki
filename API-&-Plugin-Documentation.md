@@ -4,8 +4,6 @@
 
 This page provides detailed information about the Web APIs, custom plugins, and cloud functions used by the **RoboBlocks** app. It includes descriptions of the API endpoints, request methods, request and response formats, plugin integration, and authentication mechanisms.
 
----
-
 ## API Endpoints
 
 ### Gemini API Integration
@@ -24,8 +22,6 @@ The Gemini API includes various endpoints that enable the following functionalit
 - **Process Coding Tasks**: Handle coding tasks submitted from the Blockly interface, providing feedback or executing actions.
 - **Answer App-Specific Questions**: Provide detailed answers about the app's functionality, including how to use specific Blockly blocks or app features.
 
----
-
 ## Plugin Endpoints
 
 ### Blockly Integration
@@ -36,23 +32,17 @@ Blockly is a visual programming editor by Google that uses drag-and-drop blocks.
 
 **Purpose**: The custom blocks are designed to teach specific programming concepts and interact with the robot directly. Each block represents a specific command or logic that the user can drag and drop to create programs for the robot.
 
-##### Examples of Custom Blocks
-
-###### **Go Forwards Block**
+##### **Go Forwards Block: Instructs the robot to move forward.**
 ![Go Forwards Block](https://github.com/user-attachments/assets/b01d724d-3e91-4cc1-b99d-352d661b9993)
-- **Description**: Instructs the robot to move forward.
 
-###### **Go Backwards Block**
+##### **Go Backwards Block: Instructs the robot to move backward.**
 ![Go Backwards Block](https://github.com/user-attachments/assets/6e4f244a-13c6-4c90-915c-3ad9a8f55074)
-- **Description**: Instructs the robot to move backward.
 
-###### **Moving Left Block**
+##### **Moving Left Block: Instructs the robot to turn and move left.**
 ![Moving Left Block](https://github.com/user-attachments/assets/b85d72ff-b1f7-47f1-837f-46024f9eb40b)
-- **Description**: Instructs the robot to turn and move left.
 
-###### **Moving Right Block**
+##### **Moving Right Block: Instructs the robot to turn and move right.**
 ![Moving Right Block](https://github.com/user-attachments/assets/3c50cad9-62f9-4033-936f-f0307668e620)
-- **Description**: Instructs the robot to turn and move right.
 
 #### Block Implementation
 - Each custom block is defined using Blockly’s block definition language.
@@ -61,8 +51,6 @@ Blockly is a visual programming editor by Google that uses drag-and-drop blocks.
 #### Integration
 - The BlocklyWebView Custom Widget is used to display the Blockly editor, including these custom blocks, in the app.
 - Programs created using the custom blocks can be exported or executed to interact with the robot.
-
----
 
 ### Blockly WebView Integration
 
@@ -107,8 +95,6 @@ final char = message['char'];
 await handleBlocklyCommand(char, deviceId);
 ```
 
----
-
 ### Bluetooth Integration
 
 The Bluetooth plugin is a core module that enables seamless wireless communication between the mobile application and the robot. It provides the essential interface for discovering, connecting to, and exchanging data with Bluetooth-enabled robotic devices.
@@ -149,14 +135,6 @@ Future<String> sendForward(BTDevicesStruct deviceInfo) async {
   }
 }
 ```
-
----
-
-## Request and Response Formats
-
-Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
-
----
 
 ## Authentication
 
