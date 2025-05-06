@@ -4,6 +4,43 @@ This document provides a comprehensive overview of the architecture of the RoboB
 ## Frontend Architecture
 The frontend of the RoboBlocks app is built using FlutterFlow, a visual development platform that simplifies the creation of UI components and app pages. This architecture is designed for modularity, scalability, and ease of collaboration among the development team.
 
+```
++------------------------------------------------+
+|                   Frontend                     |
+|                                                |
+|  +--------------------+   +------------------+ |
+|  |      Pages         |   |    Widgets       | |
+|  | - Screens/Views    |   | - Button         | |
+|  | - Modular Layouts  |   | - TextField      | |
+|  |                    |   | - ListView       | |
+|  |                    |   | - BlocklyWebView | |
+|  +--------------------+   +------------------+ |
+|                                                |
+|  +--------------------+   +------------------+ |
+|  | UI Design          |   | Libraries & Tools| |
+|  | - Figma Prototypes |   | - FlutterFlow    | |
+|  | - Consistent UX/UI |   | - Figma          | |
+|  +--------------------+   +------------------+ |
++------------------------------------------------+
+                      |
+                      v
++------------------------------------------------+
+|                   Backend                      |
+|                                                |
+|  +--------------------+   +------------------+ |
+|  |   Firebase Auth    |   |   Firestore      | |
+|  | - Sign-ins         |   | - User Data      | |
+|  | - Identity Mgmt    |   | - App Data       | |
+|  +--------------------+   +------------------+ |
+|                                                |
+|  +--------------------+   +------------------+ |
+|  | Firebase Analytics |   | Other APIs       | |
+|  | - Usage Insights   |   | - Gemini AI      | |
+|  | - User Behavior    |   | - Chatbot        | |
+|  +--------------------+   +------------------+ |
++------------------------------------------------+
+```
+
 ### Key Components
 - **Pages:** Represent distinct screens or views within the app. Each page is composed of various widgets and layouts that define the user interface and interactivity.
 - **Widgets:** FlutterFlow provides a set of core widgets to build the app’s interface. Key widgets include:
